@@ -1,6 +1,6 @@
 In host os,
     
-   vagrant plugin install vagrant-vbguest
+    vagrant plugin install vagrant-vbguest
  
 In guest os,
     
