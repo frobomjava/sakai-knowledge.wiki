@@ -22,9 +22,9 @@ _https://github.com/sakaiproject/sakai-wicket-maven-archetype/_
 
 -delete 'init()' function in MyApplication.java and unwanted code in MyApplication.properties as the html and java files of SecondPage and Third Page need to be deleted.
 
-**5.Fix some code of xml files form 'tool' folder as following**
+**5.Fix some code of xml files as following**
 
-> webapp/tools/sakai.frobomtool.xml
+> webapp/tools/sakai.frobomtool.xml (tool)
 
     <?xml version="1.0"?>
     <registration>
@@ -36,7 +36,7 @@ _https://github.com/sakaiproject/sakai-wicket-maven-archetype/_
         </tool>
     </registration>
 
-> webapp/WEB-INF/applicationContext.xml
+> webapp/WEB-INF/applicationContext.xml (tool)
 
     <beans xmlns="http://www.springframework.org/schema/beans"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -46,7 +46,7 @@ _https://github.com/sakaiproject/sakai-wicket-maven-archetype/_
 	</bean>
     </beans>
 
-> webapp/WEB-INF/web.xml
+> webapp/WEB-INF/web.xml (tool)
 
     <?xml version="1.0" encoding="ISO-8859-1"?>
     <web-app xmlns="http://java.sun.com/xml/ns/j2ee"
@@ -89,3 +89,25 @@ _https://github.com/sakaiproject/sakai-wicket-maven-archetype/_
     </listener>	
 
     </web-app>
+
+> webapp/WEB-INF/components.xml (pack)
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN//EN" "http://www.springframework.org/dtd/spring-beans.dtd">
+
+    <beans>
+    <bean id="pom.cache"
+        class="org.springframework.cache.ehcache.EhCacheFactoryBean">
+        <property name="cacheManager">
+            <ref bean="org.sakaiproject.memory.api.MemoryService.cacheManager"/>
+        </property>
+        <property name="cacheName">
+            <value>pom.cache</value>
+        </property>
+        <property name="maxElementsInMemory" value="1000" />
+        <property name="diskPersistent" value="false" />
+        <property name="eternal" value="false" />
+        <property name="timeToLive" value="3600" />
+        <property name="timeToIdle" value="3600" />
+    </bean>
+    </beans>
