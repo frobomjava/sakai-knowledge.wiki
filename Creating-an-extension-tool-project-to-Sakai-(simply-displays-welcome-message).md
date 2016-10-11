@@ -89,5 +89,3 @@ _https://github.com/sakaiproject/sakai-wicket-maven-archetype/_
     </listener>	
 
     </web-app>
-
-
