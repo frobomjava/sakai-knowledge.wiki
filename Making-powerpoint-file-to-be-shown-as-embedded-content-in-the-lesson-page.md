@@ -29,5 +29,5 @@ Using online-converter API,  convert PowerPoint file to SWF file.
 - Download source code from github : https://github.com/onlineconvert/onlineconvert-api-sdk-java.
 (We got error while testing sample2.java. That's why we change in the following file.)
 onlineconvert-api-sdk-java-master\src\main\java\io\swagger\client\model\InputFile.java 
-Change @JsonProperty("id") to @JsonProperty("input")
+Change @JsonProperty("id") to @JsonProperty("input").
 Then, we made jar file.
