@@ -26,7 +26,7 @@ Therefore, we decided not to continue to fix Sakai code for converting PPTX to S
 
 Using online-converter API (http://apiv2.online-convert.com/),  convert PowerPoint file to SWF file.
 - This API is available in two flavours: a free version and a paid version for professional use. For both types you need a personal API key. Register for free to obtain this key. After you have confirmed your email address, you will see your API key on the subscription page.
-   ## Free API Limitation
+   **Free API Limitation**
    - Amount of free conversion minutes within 24 hours: 30
    - Maximum upload size per file: 100 MB
    - You need to put a logo of online-convert.com on your website and link it to http://www.online-convert.com/
