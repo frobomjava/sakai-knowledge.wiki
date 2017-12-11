@@ -3,9 +3,13 @@ So,change max_allowed_packet size of sakaidatabase.
 #change max_allowed_packet size
 
 `[root@localhost sakai]#mysql -u root -p`
+
 `enter password:###`
+
 `mysql>use sakaidatabase;`
+
 `mysql>select @@global.max_allowed_packet;`
+
     `-> | @@global.max_allowed_packet |`
     `-> +-----------------------------+`
     `-> |                     4194304 |`
