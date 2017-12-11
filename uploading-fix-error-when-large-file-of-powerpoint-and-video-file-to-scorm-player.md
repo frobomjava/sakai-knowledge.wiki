@@ -33,5 +33,5 @@ mysql> Select @@global.max_allowed_packet;
 
 +-----------------------------+
 
-mysql> show variables like 'max_allowed_packet%' ;```
+mysql> show variables like 'max_allowed_packet%' ;
 
