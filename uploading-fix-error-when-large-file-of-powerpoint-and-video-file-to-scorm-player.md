@@ -2,25 +2,25 @@ when uploading zip file greater than 3MB fail and upload button disable and out 
 So,change max_allowed_packet size of sakaidatabase.
 #change max_allowed_packet size
 
-```[root@localhost sakai]#mysql -u root -p`
+```[root@localhost sakai]#mysql -u root -p
 
 enter password:###
 
-`mysql>use sakaidatabase;`
+mysql>use sakaidatabase;
 
-`mysql>select @@global.max_allowed_packet;`
+mysql>select @@global.max_allowed_packet;
 
-```+-----------------------------+
++-----------------------------+
 | @@global.max_allowed_packet |
 +-----------------------------+
 |                      4194304|
 +-----------------------------+
-1 row in set (0.00 sec)```
+1 row in set (0.00 sec)
 
 
-`mysql> SET GLOBAL max_allowed_packet=1073741824;`
+mysql> SET GLOBAL max_allowed_packet=1073741824;
 
-`mysql> Select @@global.max_allowed_packet;`
+mysql> Select @@global.max_allowed_packet;
 
 +-----------------------------+
 
@@ -32,5 +32,5 @@ enter password:###
 
 +-----------------------------+
 
-`mysql> show variables like 'max_allowed_packet%' ;`
+mysql> show variables like 'max_allowed_packet%' ;```
 
