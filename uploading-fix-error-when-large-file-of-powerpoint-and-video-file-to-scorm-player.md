@@ -10,13 +10,12 @@ enter password:###
 
 `mysql>select @@global.max_allowed_packet;`
 
--> | @@global.max_allowed_packet |
-
--> +-----------------------------+
-
--> |                     4194304 |
-
--> +-----------------------------+
++-----------------------------+
+| @@global.max_allowed_packet |
++-----------------------------+
+|                      4194304|
++-----------------------------+
+1 row in set (0.00 sec)
 
 
 `mysql> SET GLOBAL max_allowed_packet=1073741824;`
