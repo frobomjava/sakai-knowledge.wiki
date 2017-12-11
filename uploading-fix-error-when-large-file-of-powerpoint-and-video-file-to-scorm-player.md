@@ -24,13 +24,9 @@ mysql> SET GLOBAL max_allowed_packet=1073741824;
 mysql> Select @@global.max_allowed_packet;
 
 +-----------------------------+
-
 | @@global.max_allowed_packet |
-
 +-----------------------------+
-
 |                  1073741824 |
-
 +-----------------------------+
 
 mysql> show variables like 'max_allowed_packet%' ;
