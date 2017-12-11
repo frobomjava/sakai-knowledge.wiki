@@ -4,24 +4,26 @@ So,change max_allowed_packet size of sakaidatabase.
 
 `[root@localhost sakai]#mysql -u root -p`
 
-`enter password:###`
+enter password:###
 
 `mysql>use sakaidatabase;`
 
 `mysql>select @@global.max_allowed_packet;`
 
-    `-> | @@global.max_allowed_packet |`
-    `-> +-----------------------------+`
-    `-> |                     4194304 |`
-    `-> +-----------------------------+`
+-> | @@global.max_allowed_packet |
+-> +-----------------------------+
+-> |                     4194304 |
+-> +-----------------------------+
 
 `mysql> SET GLOBAL max_allowed_packet=1073741824;`
 
 `mysql> Select @@global.max_allowed_packet;`
-`+-----------------------------+`
-`| @@global.max_allowed_packet |`
-`+-----------------------------+`
-`|                  1073741824 |`
-`+-----------------------------+`
+
++-----------------------------+
+| @@global.max_allowed_packet |
++-----------------------------+
+|                  1073741824 |
++-----------------------------+
+
 `mysql> show variables like 'max_allowed_packet%' ;`
 
