@@ -11,9 +11,9 @@ enter password:###
 `mysql>select @@global.max_allowed_packet;`
 
 +-----------------------------+
-| @@global.max_allowed_packet |
+|| @@global.max_allowed_packet ||
 +-----------------------------+
-|                      4194304|
+||                      4194304||
 +-----------------------------+
 1 row in set (0.00 sec)
 
